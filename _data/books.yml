@@ -206,3 +206,12 @@ books:
     read_at: "-"
     status: "WAITING"
 
+  - title: "Surrounded by Idiots"
+    subtitle: "4 Tipe Perilaku Manusia dan Cara Berkomunikasi dengan Mereka dalam Pertemanan, Cinta, hingga Bisnis"
+    genre: ["psycology"]
+    publisher: "Bentang Pustaka"
+    author: "Thomas Erikson"
+    publish_at: "2019"
+    read_at: "-"
+    status: "WAITING"
+
