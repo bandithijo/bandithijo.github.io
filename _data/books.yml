@@ -176,8 +176,8 @@ books:
     publisher: "Keira"
     author: "Muhammad Nuruddin"
     publish_at: "2021/07"
-    read_at: "-"
-    status: "WAITING"
+    read_at: "2026/11"
+    status: "READING"
 
   - title: "Kitab Firasat"
     subtitle: "Ilmu Membaca Sifat dan Karakter Manusia dari Bentuk Tubuhnya"
@@ -185,8 +185,8 @@ books:
     publisher: "Turos"
     author: "Imam Fakhruddin Ar-Razi"
     publish_at: "2024/03"
-    read_at: "-"
-    status: "READING"
+    read_at: "2026/10"
+    status: "DONE"
 
   - title: "The Power of Now"
     subtitle: "Pedoman Menuju Pencerahan Spiritual"
