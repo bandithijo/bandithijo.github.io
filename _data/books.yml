@@ -177,7 +177,7 @@ books:
     author: "Muhammad Nuruddin"
     publish_at: "2021/07"
     read_at: "2026/11"
-    status: "READING"
+    status: "DONE"
 
   - title: "Kitab Firasat"
     subtitle: "Ilmu Membaca Sifat dan Karakter Manusia dari Bentuk Tubuhnya"
@@ -215,3 +215,11 @@ books:
     read_at: "-"
     status: "WAITING"
 
+  - title: "Tahdzib Sirah Ibnu Hisyam"
+    subtitle: "Salah Satu Referensi yang Mula-mula Ditulis Tentang Sirah Nabawiyah"
+    genre: ["biografi", "history"]
+    publisher: "Al Qowam"
+    author: "Abdussalam Muhammad Harun"
+    publish_at: "2023/12"
+    read_at: "2026/12"
+    status: "READING"
