@@ -60,7 +60,7 @@ Ceritanya dapat teman-teman baca [**Migrasi BLog 2.0**]({{ absolute_url }}/blog/
 | **Microsoft Windows ME, XP, Vista**                 | 2002 - 2008                      | 6 tahun                 |
 | **OS X 10.5, 10.6, 10.7, 10.8, 10.9, 10.10, 10.11** | 2009 - 2015                      | 7 tahun                 |
 | **Linux**                                           | 2016 - Nov 2025                  | 9 tahun 10 bulan        |
-| **macOS 15**                                        | Nov 2025 - Sekarang              | ± {{ date2 }} tahun     |
+| **macOS 15, 26, 27**                                        | Nov 2025 - Sekarang              | ± {{ date2 }} tahun     |
 
 
 ## Mesin ketik yang digunakan?
